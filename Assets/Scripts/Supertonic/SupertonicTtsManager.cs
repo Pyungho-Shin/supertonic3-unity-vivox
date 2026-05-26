@@ -30,7 +30,7 @@ namespace Supertonic.Unity
         static SupertonicTtsManager _instance;
         static bool _applicationQuitting;
 
-        public static bool HasInstance => _instance != null;
+        public static bool HasInstance => !_applicationQuitting && _instance != null;
 
         public static SupertonicTtsManager Instance
         {
